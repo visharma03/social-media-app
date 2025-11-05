@@ -1,0 +1,51 @@
+.sidebar {
+  flex: 2.5;
+  height: calc(100vh - 50px);
+  overflow-y: scroll;
+  position: sticky;
+  top: 50px;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgb(179, 179, 179);
+}
+
+.sidebarWrapper {
+  padding: 20px;
+}
+
+.sidebarList {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.linkStyle {
+  text-decoration: none;
+  color: black;
+}
+
+.sidebarListItem {
+  display: flex;
+  align-items: center;
+  margin: 15px 5px;
+  padding: 15px 10px;
+}
+
+.sidebarListItem:hover {
+  background-color: rgb(245, 243, 243);
+}
+
+.sidebarIcon {
+  margin-right: 10px;
+}
+
+.sidebarHr {
+  margin: 20px 0;
+}

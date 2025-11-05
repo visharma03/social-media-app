@@ -1,0 +1,27 @@
+.rightbarFriend {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+.rightbarFriend:hover {
+    background-color: rgb(245, 243, 243);
+  }
+  
+.rightbarProfileImgContainer {
+    margin-right: 10px;
+  }
+  
+.rightbarProfileImg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+.rightbarUsername{
+    font-weight: 500;
+    color: black;
+  }

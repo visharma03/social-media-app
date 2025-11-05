@@ -1,0 +1,105 @@
+.rightbar {
+  flex: 3;
+  height: calc(100vh - 50px);
+  overflow-y: scroll;
+  position: sticky;
+  top: 50px;
+}
+
+.rightbarWrapper {
+  padding: 20px 5px;
+}
+
+.chatMenuInput {
+  width: 90%;
+  border: none;
+  padding: 10px 10px;
+  border-bottom: 1px solid gray;
+}
+
+.chatMenuInput:focus {
+  outline: none;
+}
+
+.rightbarTitle{
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.rightbarFriendList {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.rightbarFollowings{
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: space-around; */
+}
+
+.rightbarFollowing{
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 5px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.rightbarFollowing:hover {
+  background-color: rgb(233, 226, 226);
+}
+
+.rightbarFollowingImg{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.rightbarFollowingName {
+  color: black;
+  text-align: center;
+}
+
+.rightbarEditButton {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border: none;
+  background-color: #1872f2;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.editIcon {
+  margin-left: 5px;
+}
+
+.rightbarFollowButton{
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border: none;
+  background-color: #1872f2;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.rightbarFollowButton:focus{
+  outline: none;
+}

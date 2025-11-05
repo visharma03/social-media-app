@@ -1,0 +1,120 @@
+.messenger {
+  height: calc(100vh - 70px);
+  display: flex;
+}
+
+.tittle {
+  margin: 10px 5px;
+}
+
+.noConversation {
+  margin: 10px;
+  font-size: 14px;
+}
+
+.conversationHr {
+  margin: 20px 0;
+}
+
+.conversationFriendList {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.chatMenu {
+  flex: 3;
+  height: calc(100vh - 50px);
+  overflow-y: scroll;
+  position: sticky;
+  top: 50px;
+}
+
+.chatMenuInput {
+  width: 90%;
+  border: none;
+  margin: 10px 5px;
+  padding: 10px 10px;
+  border-bottom: 1px solid gray;
+}
+
+.chatMenuInput:focus {
+  outline: none;
+}
+
+.chatBox {
+  flex: 6;
+}
+
+.chatBoxWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.chatBoxTop {
+  height: 100%;
+  overflow-y: scroll;
+  padding-right: 10px;
+}
+
+.chatBoxBottom {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chatMessageInput {
+  width: 80%;
+  height: 90px;
+  padding: 10px;
+}
+
+.chatSubmitButton {
+  width: 70px;
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: teal;
+  color: white;
+}
+
+.chatOnline {
+  flex: 3;
+}
+
+.chatMenuWrapper,
+.chatBoxWrapper,
+.chatOnlineWrapper {
+  padding: 10px;
+  height: 100%;
+}
+
+.noConversationText {
+  position: absolute;
+  top: 10%;
+  font-size: 50px;
+  color: rgb(224, 220, 220);
+  cursor: default;
+}
+
+@media screen and (max-width: 768px) {
+  .chatMenu {
+    flex: 1;
+  }
+
+  .chatMenuInput {
+    display: none;
+  }
+
+  .chatBox{
+    flex: 10;
+  }
+
+  .chatOnline{
+    flex: 1px;
+  }
+}
